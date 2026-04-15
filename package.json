@@ -1,0 +1,17 @@
+{
+  "name": "ia-driven-refactor",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:legacy": "npx playwright test --project=legacy",
+    "test:refactored": "npx playwright test --project=refactored"
+  },
+  "keywords": ["playwright", "pom", "test-automation", "ai-refactor"],
+  "author": "",
+  "license": "ISC",
+  "description": "LLM-driven migration from legacy Playwright scripts to Page Object Model",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
